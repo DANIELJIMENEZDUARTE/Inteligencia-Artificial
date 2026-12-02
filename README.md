@@ -28,6 +28,13 @@ Tareas de la materia de Fundamentos de Inteligencia Artificial.
 | [U3/Digitos 0-9](<U3/Digitos 0-9>) | Reconocimiento de digitos del 0-9 |
 | [U3/CNN Clasificación rostros](<U3/CNN Clasificación rostros>) | CNN Clasificación rostros |
 
+## Unidad 4
+
+| Carpeta | Contenido |
+|---|---|
+| [U4/Portarretrato digital](<U4/Portarretrato digital>) | Portaretrato Digital con 3 modelos |
+| [U4/KNN](<U4/KNN>) | KNN |
+
 
 
 
