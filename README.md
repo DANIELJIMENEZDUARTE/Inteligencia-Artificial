@@ -34,7 +34,7 @@ Tareas de la materia de Fundamentos de Inteligencia Artificial.
 |---|---|
 | [U4/Portarretrato digital](<U4/Portarretrato digital>) | Portaretrato Digital con 3 modelos |
 | [U4/KNN](<U4/KNN>) | KNN |
-| [U4/AutoEncoder](<U4/Autoencoder>) | AutoEncoder |
+| [U4/AutoEncoder](<U4/AutoEncoder>) | AutoEncoder |
 
 
 
